@@ -3,6 +3,8 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3200&pause=1200&color=E76F51&center=true&vCenter=true&width=760&height=55&lines=Hi%2C+I'm+Anusha.+Welcome+to+my+workspace.;Exploring+spaces%2C+structures+and+stories.;From+sketches+to+models+to+3D+experiences.;Designing+with+climate%2C+culture+and+care." alt="Animated introduction: exploring architecture, visualization and design" />
 
+  <img src="https://raw.githubusercontent.com/archbyanusha/archbyanusha/main/assets/float-bloom.svg" width="90" alt="A small flower gently floating up and down" />
+
   <p><strong>B.Arch student · Aspiring Architect · 3D Visualisation</strong></p>
   <p>Exploring the connections between thoughtful spaces, local culture, and practical digital tools.</p>
 

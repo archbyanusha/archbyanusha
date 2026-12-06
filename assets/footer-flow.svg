@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" preserveAspectRatio="none">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#E76F51"/>
-      <stop offset="0.5" stop-color="#F4A261"/>
-      <stop offset="1" stop-color="#2A9D8F"/>
-    </linearGradient>
-  </defs>
-  <path d="M0,30 C200,5 400,55 600,30 C800,5 1000,55 1200,30 L1200,60 L0,60 Z" fill="url(#g)" opacity="0.9"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-labelledby="title desc">
+<title id="title">Flowing color wave</title>
+<desc id="desc">Smooth looping gradient with gently floating waves, moving up and down.</desc>
+<defs>
+<linearGradient id="flow" x1="0%" y1="0%" x2="100%" y2="30%">
+<stop offset="0%" stop-color="#E76F51"><animate attributeName="stop-color" values="#E76F51;#F4A261;#E9C46A;#2A9D8F;#264653;#E76F51" dur="32s" repeatCount="indefinite" calcMode="linear"/></stop>
+<stop offset="50%" stop-color="#F4A261"><animate attributeName="stop-color" values="#F4A261;#E9C46A;#2A9D8F;#264653;#E76F51;#F4A261" dur="32s" repeatCount="indefinite" calcMode="linear"/></stop>
+<stop offset="100%" stop-color="#2A9D8F"><animate attributeName="stop-color" values="#2A9D8F;#264653;#E76F51;#F4A261;#E9C46A;#2A9D8F" dur="32s" repeatCount="indefinite" calcMode="linear"/></stop>
+<animateTransform attributeName="gradientTransform" type="translate" values="0 0;0.08 0;0 0" dur="16s" repeatCount="indefinite"/>
+</linearGradient>
+</defs>
+<path fill="url(#flow)" d="M0 35 Q300 0 600 35 T1200 35 V130 H0Z"><animate attributeName="d" values="M0 35 Q300 0 600 35 T1200 35 V130 H0Z;M0 35 Q300 70 600 35 T1200 35 V130 H0Z;M0 35 Q300 0 600 35 T1200 35 V130 H0Z" dur="10s" repeatCount="indefinite"/></path>
+<path fill="url(#flow)" opacity=".25" d="M0 70 Q300 40 600 70 T1200 70 V130 H0Z"><animate attributeName="d" values="M0 70 Q300 40 600 70 T1200 70 V130 H0Z;M0 70 Q300 100 600 70 T1200 70 V130 H0Z;M0 70 Q300 40 600 70 T1200 70 V130 H0Z" dur="12s" repeatCount="indefinite"/></path>
 </svg>
