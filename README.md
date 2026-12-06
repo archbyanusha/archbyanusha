@@ -102,9 +102,15 @@ I'm developing my design fundamentals alongside my architecture practice.
 
 Interested in architecture, visualization, cultural heritage, or learning through practical projects? I'd enjoy exchanging ideas.
 
+- **LinkedIn:** [anusha-pant-539a5b448](https://www.linkedin.com/in/anusha-pant-539a5b448/) — 5th-semester B.Arch student, Far Western University; AutoCAD, SketchUp, Revit, and 3D Modeling.
+- **Facebook:** [Anusha Pant](https://www.facebook.com/61592755102746) — small content creator, sharing architecture and everyday life from Kanchanpur, Nepal.
+- **Instagram:** [@anusha935357](https://www.instagram.com/anusha935357) — personal account.
+
 <p align="center">
   <a href="https://www.linkedin.com/in/anusha-pant-539a5b448/"><img src="https://img.shields.io/badge/LinkedIn-Anusha_Pant-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Anusha Pant on LinkedIn" /></a>
   <a href="https://github.com/archbyanusha"><img src="https://img.shields.io/badge/GitHub-archbyanusha-181717?style=for-the-badge&logo=github&logoColor=white" alt="Anusha Pant on GitHub" /></a>
+  <a href="https://www.facebook.com/61592755102746"><img src="https://img.shields.io/badge/Facebook-Anusha_Pant-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Anusha Pant on Facebook" /></a>
+  <a href="https://www.instagram.com/anusha935357"><img src="https://img.shields.io/badge/Instagram-anusha935357-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Anusha Pant on Instagram" /></a>
 </p>
 
 <div align="center">
